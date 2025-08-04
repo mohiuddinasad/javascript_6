@@ -1,0 +1,126 @@
+/* =============== CSS COMMON START ====================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 1170px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* =============== CSS COMMON END ======================*/
+
+#scroling {
+    height: 100vh;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#scroling .image_wraper {
+    width: calc(25% - 16px);
+    margin: 0 8px;
+}
+
+#scroling .image_wraper img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#scroling .preview {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    visibility: hidden;
+    opacity: 0;
+}
+#scroling .preview.active{
+    visibility: visible;
+    opacity: 1;
+}
+#scroling .preview .preview_img{
+    width: 30%;
+}
+#scroling .preview .preview_img img {
+    width: 100%;
+    /* height: 100%; */
+    
+}
+
+#scroling .preview .right{
+    display: inline-block;
+    right: 30%;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    color: #fff;
+    background-color: #000;
+    cursor: pointer;
+    border-radius: 50%;
+    /* margin-left: 10px; */
+}
+#scroling .preview .left{
+    display: inline-block;
+    left: 30%;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    color: #fff;
+    background-color: #000;
+    cursor: pointer;
+    border-radius: 50%;
+    /* margin-left: 10px; */
+}
+
+#scroling .preview .cross{
+    display: inline-block;
+    top: 20px;
+    right: 20px;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    color: #000;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 50%;
+    /* margin-left: 10px; */
+}
+#scroling .preview .cross:hover{
+    transform: rotate(360deg);
+    transition: 0.5s;
+}
